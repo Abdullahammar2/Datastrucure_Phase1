@@ -1,0 +1,6 @@
+# Compiled classes
+out/
+*.class
+
+# Generated Javadoc - regenerate with: javadoc -d docs -private *.java
+docs/
